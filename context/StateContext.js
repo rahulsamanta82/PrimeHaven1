@@ -40,7 +40,7 @@ export const StateContext=({children})=>{
 
 
         }
-        toast.success(`${qty} ${product.name} añadido al carrito `)
+        toast.success(`${qty} ${product.name} added to cart`)
 
     }
 
